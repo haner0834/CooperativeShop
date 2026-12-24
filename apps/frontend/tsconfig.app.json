@@ -28,6 +28,7 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true,
+    "allowUnreachableCode": true,
     "baseUrl": "src/*",
     "paths": {
       "@shared/*": ["../shared/*"],
