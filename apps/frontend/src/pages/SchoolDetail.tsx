@@ -28,7 +28,6 @@ import PageMeta, { routesMeta } from "../widgets/PageMeta";
 
 const SchoolDetail = () => {
   const { abbr: schoolAbbrParam } = useParams();
-  // @ts-expect-error
   const [schoolAbbr, setSchoolAbbr] = useState(schoolAbbrParam);
   const { activeUserRef, restorePromise } = useAuth();
   const [school, setSchool] = useState<School | null>(null);
