@@ -42,7 +42,7 @@
 - **跨平台服務：** 提供 Web 平台及 iOS App，支援不同使用情境。
 - **商家營運管理：** 整合資料審核與社群媒體發布流程，降低人工維護負擔。
 
-<圖片：網站首頁截圖>
+<img alt="Website homepage screenshot" src="https://tnshops.org/screenshots/intro-page.png"/>
 
 ## 背景與問題分析
 
