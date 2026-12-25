@@ -15,11 +15,7 @@ import queryString from "query-string";
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <BrowserRouter>
-      <div className="flex flex-col items-center justify-center w-full min-h-dvh px-4 text-center">
-        <p>此網站正在維護，請稍後再試</p>
-        <p>This website is under maintenance, please try later.</p>
-      </div>
-      {/* <QueryParamProvider
+      <QueryParamProvider
         adapter={ReactRouter6Adapter}
         options={{
           searchStringToObject: queryString.parse,
@@ -35,7 +31,7 @@ createRoot(document.getElementById("root")!).render(
             </NavbarButtonsProvider>
           </DeviceProvider>
         </PathHistoryProvider>
-      </QueryParamProvider> */}
+      </QueryParamProvider>
     </BrowserRouter>
   </StrictMode>
 );

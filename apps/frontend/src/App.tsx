@@ -80,7 +80,7 @@ function App() {
 
   return (
     <Routes>
-      {/* <Route element={<StudentAuthLayout />}>
+      <Route element={<StudentAuthLayout />}>
         <Route path="/" element={<Navbar />}>
           <Route index element={<Root />} />
           <Route path="intro" element={<Intro />} />
@@ -131,7 +131,7 @@ function App() {
           <Route index element={<AdminDashboard />} />
           <Route path="draft-review/:id" element={<DraftReview />} />
         </Route>
-      </Route> */}
+      </Route>
     </Routes>
   );
 }
